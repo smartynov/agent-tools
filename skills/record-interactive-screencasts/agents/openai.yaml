@@ -1,0 +1,14 @@
+interface:
+  display_name: Interactive Screencasts
+  short_description: Self-recording demos with narration and music
+  default_prompt: Use $record-interactive-screencasts to create a self-running, self-recording
+    visual tour of this interface.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

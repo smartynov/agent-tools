@@ -1,0 +1,16 @@
+{
+  "name": "smartynov-agent-tools",
+  "owner": {
+    "name": "Sergey Martynov"
+  },
+  "metadata": {
+    "description": "Skills and plugins for AI coding agents."
+  },
+  "plugins": [
+    {
+      "name": "interactive-screencasts",
+      "source": "./",
+      "description": "Build browser demos with a choreographed cursor and optional narration, music, and video recording."
+    }
+  ]
+}

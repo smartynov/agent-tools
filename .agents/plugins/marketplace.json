@@ -1,0 +1,20 @@
+{
+  "name": "smartynov-agent-tools",
+  "interface": {
+    "displayName": "Agent Tools"
+  },
+  "plugins": [
+    {
+      "name": "interactive-screencasts",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

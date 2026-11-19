@@ -1,0 +1,14 @@
+{
+  "name": "interactive-screencasts",
+  "version": "0.1.0",
+  "description": "Build browser demos with a choreographed cursor and optional narration, music, and video recording.",
+  "author": {
+    "name": "Sergey Martynov"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Interactive Screencasts"
+  },
+  "repository": "https://github.com/smartynov/agent-tools",
+  "license": "MIT"
+}
