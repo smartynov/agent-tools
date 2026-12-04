@@ -1,0 +1,4 @@
+interface:
+  display_name: "Экспорт диалогов Codex"
+  short_description: "Диалог или проект в MD с учётом ветвлений"
+  default_prompt: "Используй $codex-dialog-export, чтобы механически экспортировать этот диалог в Markdown."
